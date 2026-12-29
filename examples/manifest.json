@@ -1,0 +1,41 @@
+{
+  "files": [
+    {
+      "id": "F1",
+      "path": "price.mjs",
+      "kind": "source",
+      "summary": "Pure unit-price arithmetic."
+    },
+    {
+      "id": "F2",
+      "path": "cart.mjs",
+      "kind": "source",
+      "summary": "Cart calculation imports price."
+    },
+    {
+      "id": "F3",
+      "path": "cart.test.mjs",
+      "kind": "test",
+      "summary": "Cart totals and empty cart checks."
+    },
+    {
+      "id": "F4",
+      "path": "auth.test.mjs",
+      "kind": "test",
+      "summary": "Unrelated sign-in validation."
+    }
+  ],
+  "edges": [
+    [
+      "F2",
+      "F1"
+    ],
+    [
+      "F3",
+      "F2"
+    ]
+  ],
+  "changed": [
+    "F1"
+  ]
+}

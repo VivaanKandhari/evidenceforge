@@ -1,0 +1,20 @@
+{
+  "files": [
+    ".env.example",
+    ".gitignore",
+    "LICENSE",
+    "PUBLICATION.json",
+    "README.md",
+    "package.json",
+    "core.mjs",
+    "provider.mjs",
+    "server.mjs",
+    "cli.mjs",
+    "test.mjs",
+    "cli.test.mjs",
+    "examples/manifest.json",
+    "public/index.html",
+    "public/app.mjs",
+    "public/style.css"
+  ]
+}
