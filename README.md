@@ -34,3 +34,7 @@ Official reference: https://docs.tokenfactory.nebius.com/quickstart . Before liv
 Only `node cli.mjs --input examples/manifest.json --live` opts into direct Nebius inference. It requires both NEBIUS_API_KEY and NEBIUS_MODEL and may consume paid credits. It sends the supplied manifest to Nebius; use authorized data only. Help and offline mode never infer. Evidence is marked offline versus nebius-live; generated recommendations are checked by the same core verifier as the HTTP app. The CLI never executes tests.
 
 `npm test` runs both test.mjs and cli.test.mjs. `PUBLICATION.json` is the explicit source publication allowlist. It excludes secrets, .env files, logs, generated review exports, research copies, caches and dependencies. The original code is licensed under MIT; see LICENSE.
+
+## Local browser analysis
+
+Analyze impact locally calls only the loopback server's `/api/analyze` route. It works without a provider key, displays required tests and the computed changed-to-test paths, consumes no inference quota, and makes no model request even when a key is configured. Its export is explicitly marked `mode: offline` and named evidenceforge-offline-impact.json. Review with Nebius is a separate configured live action. Both actions validate the same manifest. Input edits invalidate exports; a response arriving after an edit is discarded rather than exported as current evidence. Local analysis alone does not establish or claim any hosted model integration.
