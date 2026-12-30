@@ -1,1 +1,1 @@
-{"name":"evidenceforge","version":"0.1.0","private":true,"type":"module","license":"MIT","scripts":{"start":"node server.mjs","test":"node --test test.mjs cli.test.mjs","impact":"node cli.mjs"},"engines":{"node":">=22"}}
+{"name":"evidenceforge","version":"0.1.0","private":true,"type":"module","license":"MIT","scripts":{"start":"node server.mjs","test":"node --test test.mjs cli.test.mjs graph.test.mjs","impact":"node cli.mjs"},"engines":{"node":">=22"}}
